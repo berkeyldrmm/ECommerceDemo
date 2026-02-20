@@ -1,0 +1,6 @@
+@ECommerceDemo.Presentation_HostAddress = http://localhost:5014
+
+GET {{ECommerceDemo.Presentation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
